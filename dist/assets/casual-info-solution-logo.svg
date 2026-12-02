@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="120" viewBox="0 0 740 120" role="img" aria-labelledby="title desc">
+  <title id="title">Casual Info Solution</title>
+  <desc id="desc">Casual Info Solution logo</desc>
+  <g transform="translate(8 8)">
+    <path d="M48 52a40 40 0 1 1 30 38" fill="none" stroke="#0b1d42" stroke-width="16" stroke-linecap="round"/>
+    <path d="M45 89 103 25" fill="none" stroke="#ff6a55" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="45" cy="89" r="9" fill="#ff6a55"/><circle cx="103" cy="25" r="9" fill="#ff6a55"/>
+    <path d="M45 52h36M45 72h22" fill="none" stroke="#11cbb7" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="76" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.6" fill="#0b1d42">Casual <tspan fill="#11cbb7">Info</tspan> Solution</text>
+</svg>
